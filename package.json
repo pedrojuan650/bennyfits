@@ -1,0 +1,1 @@
+{"name":"card-perks-preview","private":true,"type":"module","scripts":{"test":"node --test PREVIEW/test/*.test.mjs","build":"node PREVIEW/build.mjs"}}
